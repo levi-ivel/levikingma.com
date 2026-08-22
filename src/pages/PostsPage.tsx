@@ -6,7 +6,7 @@ import "../styles/pages/PostsPage.css";
 const POSTS: PostCardProps[] = [
   {
     href: "/posts/the-2025-advent-of-code-showdown",
-    title: "The 2025 Advent of Code Showdown:\n12 Days, 12 Languages",
+    title: "The 2025 Advent of Code Showdown",
     coverKind: "tree",
   },
   {

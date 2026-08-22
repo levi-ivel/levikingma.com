@@ -6,6 +6,19 @@ import { useToast } from "../hooks/useToast";
 
 const BOOKS: Omit<BookCardProps, "onCopy">[] = [
   {
+    title: "Project Management",
+    author: "Rory Burke",
+    image: "project-management.webp",
+    alt: "Project Management: Planning and Control Techniques cover",
+    currentlyReading: true,
+  },
+  {
+    title: "The Art of Explanation",
+    author: "Ros Atkins",
+    image: "art-of-explanation.webp",
+    alt: "The Art of Explanation cover",
+  },
+  {
     title: "Emptiness Dancing",
     author: "Adyashanti",
     image: "emptiness.webp",
