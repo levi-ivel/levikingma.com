@@ -25,6 +25,19 @@ export function PostsPage() {
           name="description"
           content="A collection of blog posts about software development and system design."
         />
+        <link rel="canonical" href="https://www.levikingma.com/posts" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Posts - Levi Kingma" />
+        <meta
+          property="og:description"
+          content="A collection of blog posts about software development and system design."
+        />
+        <meta property="og:url" content="https://www.levikingma.com/posts" />
+        <meta name="twitter:title" content="Posts - Levi Kingma" />
+        <meta
+          name="twitter:description"
+          content="A collection of blog posts about software development and system design."
+        />
       </Helmet>
       <nav className="top-nav">
         <Link to="/" className="nav-link">

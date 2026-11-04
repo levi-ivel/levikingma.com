@@ -9,6 +9,13 @@ export function ObjPage() {
             <Helmet>
                 <title>Towards Perfect Note Taking: Levi Kingma</title>
                 <meta name="description" content="A comparison of five approaches to taking personal notes." />
+                <link rel="canonical" href="https://www.levikingma.com/posts/towards-perfect-note-taking" />
+                <meta property="og:type" content="article" />
+                <meta property="og:title" content="Towards Perfect Note Taking: Levi Kingma" />
+                <meta property="og:description" content="A comparison of five approaches to taking personal notes." />
+                <meta property="og:url" content="https://www.levikingma.com/posts/towards-perfect-note-taking" />
+                <meta name="twitter:title" content="Towards Perfect Note Taking: Levi Kingma" />
+                <meta name="twitter:description" content="A comparison of five approaches to taking personal notes." />
             </Helmet>
             <nav className="top-nav">
                 <Link to="/posts" className="nav-link">posts</Link>

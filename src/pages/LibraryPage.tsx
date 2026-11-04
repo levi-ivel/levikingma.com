@@ -70,6 +70,13 @@ export function LibraryPage() {
           name="description"
           content="A collection of books I enjoyed reading."
         />
+        <link rel="canonical" href="https://www.levikingma.com/library" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Library - Levi Kingma" />
+        <meta property="og:description" content="A collection of books I enjoyed reading." />
+        <meta property="og:url" content="https://www.levikingma.com/library" />
+        <meta name="twitter:title" content="Library - Levi Kingma" />
+        <meta name="twitter:description" content="A collection of books I enjoyed reading." />
       </Helmet>
       <nav className="top-nav">
         <Link to="/" className="nav-link">

@@ -14,6 +14,13 @@ export function AoC2025Page() {
             <Helmet>
                 <title>The 2025 Advent of Code Showdown - Levi Kingma</title>
                 <meta name="description" content="A detailed look at the 2025 Advent of Code challenge where I participated with a new programming language for each day." />
+                <link rel="canonical" href="https://www.levikingma.com/posts/the-2025-advent-of-code-showdown" />
+                <meta property="og:type" content="article" />
+                <meta property="og:title" content="The 2025 Advent of Code Showdown - Levi Kingma" />
+                <meta property="og:description" content="A detailed look at the 2025 Advent of Code challenge where I participated with a new programming language for each day." />
+                <meta property="og:url" content="https://www.levikingma.com/posts/the-2025-advent-of-code-showdown" />
+                <meta name="twitter:title" content="The 2025 Advent of Code Showdown - Levi Kingma" />
+                <meta name="twitter:description" content="A detailed look at the 2025 Advent of Code challenge where I participated with a new programming language for each day." />
             </Helmet>
             <nav className="top-nav">
                 <Link to="/posts" className="nav-link">posts</Link>
