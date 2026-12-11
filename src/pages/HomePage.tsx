@@ -84,7 +84,7 @@ export function HomePage() {
             <i className="fas fa-envelope fa-2x spring-icon"></i>
           </a>
           <a
-            href="https://www.linkedin.com/in/levi-kingma-36a317293/"
+            href="https://www.linkedin.com/in/levi-kingma"
             target="_blank"
             rel="noreferrer"
             className="social-btn"
