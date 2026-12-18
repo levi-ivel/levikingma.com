@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import { Link } from "react-router-dom";
 import treeArt from "../assets/tree.txt?raw";
 import wheatArt from "../assets/wheat.txt?raw";
@@ -18,6 +18,7 @@ export type PostCardProps = {
 
 export function PostCard({ href, coverKind, title }: PostCardProps) {
     const { arrow, onMouseEnter: animateArrowIn, onMouseLeave: animateArrowOut } = useAnimatedArrow();
+    const [hovered, setHovered] = useState(false);
     const [wheatStage, setWheatStage] = useState(0);
     const wheatStageRef = useRef(0);
     const wheatIntervalRef = useRef<number | null>(null);
@@ -33,7 +34,7 @@ export function PostCard({ href, coverKind, title }: PostCardProps) {
     }, []);
 
     function animateWheat(target: number) {
-        if (coverKind !== "wheat" || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        if (coverKind !== "wheat") {
             return;
         }
 
@@ -63,18 +64,26 @@ export function PostCard({ href, coverKind, title }: PostCardProps) {
         }, target === 0 ? 35 : 55);
     }
 
-    function handleMouseEnter() {
+    function handlePointerEnter(event: PointerEvent) {
+        if (event.pointerType === "touch" || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+            return;
+        }
+
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        setHovered(true);
         animateArrowIn();
         animateWheat(wheatAnimation.totalStages);
     }
 
-    function handleMouseLeave() {
+    function handlePointerLeave(event: PointerEvent) {
+        if (event.pointerType === "touch") return;
+        setHovered(false);
         animateArrowOut();
         animateWheat(0);
     }
 
     return (
-        <Link to={href} className="post-card" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
+        <Link to={href} className="post-card" data-hovered={hovered} onPointerEnter={handlePointerEnter} onPointerLeave={handlePointerLeave}>
             <div className="post-cover">
                 <pre
                     className={`post-cover-art post-cover-art-${coverKind}`}
