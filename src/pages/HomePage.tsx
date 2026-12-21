@@ -71,7 +71,6 @@ export function HomePage() {
           <pre className="ascii-art">{asciiArt}</pre>
         </div>
 
-        {/* Font Awesome Free 6.5.1 by Fonticons, Inc. https://fontawesome.com/license/free (CC BY 4.0) */}
         <div className="contact-links">
           <a
             href="https://github.com/levi-ivel"
